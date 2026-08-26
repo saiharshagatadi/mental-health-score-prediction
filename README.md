@@ -1,6 +1,7 @@
 # 🧠 Mental Health Score Prediction
 
 A machine learning project that predicts an estimated mental health score using a Random Forest regression model.
+🔗 [Live Demo](https://mental-health-score-prediction-xcase53ayen7tuvxcgrwmc.streamlit.app/)
 
 ## 🚀 Project Overview
 
